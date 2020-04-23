@@ -22,3 +22,31 @@
 `SMS_R_SYSTEM.SMSUniqueIdentifier,SMS_R_SYSTEM.ResourceDomainORWorkgroup,`
 `SMS_R_SYSTEM.Client from SMS_R_System inner join SMS_G_System_LOGICAL_DISK on SMS_G_System_LOGICAL_DISK.ResourceID = SMS_R_System.ResourceId`
 `where SMS_G_System_LOGICAL_DISK.DeviceID = “C:” and SMS_G_System_LOGICAL_DISK.FreeSpace &lt;= 1000`
+
+# All computer objects installed in the specific site "PS1"
+`select SMS_R_SYSTEM.ResourceID, SMS_R_SYSTEM.ResourceType, SMS_R_SYSTEM.Name, SMS_R_SYSTEM.SMSUniqueIdentifier,`
+`SMS_R_SYSTEM.ResourceDomainORWorkgroup, SMS_R_SYSTEM.Client from SMS_R_System`
+`where SMS_R_System.ADSiteName = 'PS1' AND client=1`
+
+# ALL SCCM 2007 R3 Clients
+`select SMS_R_SYSTEM.ResourceID, SMS_R_SYSTEM.ResourceType, SMS_R_SYSTEM.Name, SMS_R_SYSTEM.SMSUniqueIdentifier,`
+`SMS_R_SYSTEM.ResourceDomainORWorkgroup, SMS_R_SYSTEM.Client from SMS_R_System`
+`where SMS_R_System.ClientVersion like “4.00.6487.2187″ or SMS_R_System.ClientVersion  like “4.00.6487.2157″`
+
+# All computers WITHOUT a Configuration Manager Clients
+`select SMS_R_SYSTEM.ResourceID, SMS_R_SYSTEM.ResourceType, SMS_R_SYSTEM.Name, SMS_R_SYSTEM.SMSUniqueIdentifier,`
+`SMS_R_SYSTEM.ResourceDomainORWorkgroup, SMS_R_SYSTEM.Client`
+`from SMS_R_System where SMS_R_System.Client is null`
+
+# Collection based on OU (Change the OU to reflect your needs)
+`select * from  SMS_R_System where LOWER(SMS_R_System.SystemOUName) = "domain.local/OU/OU"`
+
+# Collection for all workstations
+`select SMS_R_SYSTEM.ResourceID, SMS_R_SYSTEM.ResourceType, SMS_R_SYSTEM.Name, SMS_R_SYSTEM.SMSUniqueIdentifier,`
+`SMS_R_SYSTEM.ResourceDomainORWorkgroup, SMS_R_SYSTEM.Client`
+`from SMS_R_System where SMS_R_System.OperatingSystemNameandVersion like "%workstation%"`
+
+# Collection of all Windows 10 Systems
+`select SMS_R_SYSTEM.ResourceID, SMS_R_SYSTEM.ResourceType, SMS_R_SYSTEM.Name, SMS_R_SYSTEM.SMSUniqueIdentifier,`
+`SMS_R_SYSTEM.ResourceDomainORWorkgroup, SMS_R_SYSTEM.Client from SMS_R_System`
+`where SMS_R_System.OperatingSystemNameandVersion like "%workstation 6.3%"`
