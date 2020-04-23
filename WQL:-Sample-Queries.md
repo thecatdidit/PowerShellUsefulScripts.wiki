@@ -50,3 +50,36 @@
 `select SMS_R_SYSTEM.ResourceID, SMS_R_SYSTEM.ResourceType, SMS_R_SYSTEM.Name, SMS_R_SYSTEM.SMSUniqueIdentifier,`
 `SMS_R_SYSTEM.ResourceDomainORWorkgroup, SMS_R_SYSTEM.Client from SMS_R_System`
 `where SMS_R_System.OperatingSystemNameandVersion like "%workstation 6.3%"`
+
+# Collection of all Windows Vista Systems
+`select SMS_R_SYSTEM.ResourceID, SMS_R_SYSTEM.ResourceType, SMS_R_SYSTEM.Name, SMS_R_SYSTEM.SMSUniqueIdentifier,`
+`SMS_R_SYSTEM.ResourceDomainORWorkgroup, SMS_R_SYSTEM.Client from SMS_R_System`
+`where SMS_R_System.OperatingSystemNameandVersion like "%workstation 6.1%"`
+
+# Collection of all Windows XP Systems
+`select SMS_R_SYSTEM.ResourceID, SMS_R_SYSTEM.ResourceType, SMS_R_SYSTEM.Name, SMS_R_SYSTEM.SMSUniqueIdentifier,`
+`SMS_R_SYSTEM.ResourceDomainORWorkgroup, SMS_R_SYSTEM.Client from SMS_R_System`
+`where SMS_R_System.OperatingSystemNameandVersion like "%workstation 5.1%"`
+
+#Collection of Computers Ending with Odd Number
+`select SMS_R_SYSTEM.ResourceID,SMS_R_SYSTEM.ResourceType,`
+`SMS_R_SYSTEM.Name,SMS_R_SYSTEM.SMSUniqueIdentifier,`
+`SMS_R_SYSTEM.ResourceDomainORWorkgroup,`
+`SMS_R_SYSTEM.Client from SMS_R_System`
+`where SMS_R_System.Name like "%1"`
+`or SMS_R_System.Name like "%3"`
+`or SMS_R_System.Name like "%5"`
+`or SMS_R_System.Name like "%7"`
+`or SMS_R_System.Name like "%9"`
+
+#Collection of Computer Ending with Even Number
+`select SMS_R_SYSTEM.ResourceID,SMS_R_SYSTEM.ResourceType,`
+`SMS_R_SYSTEM.Name,SMS_R_SYSTEM.SMSUniqueIdentifier,`
+`SMS_R_SYSTEM.ResourceDomainORWorkgroup,`
+`SMS_R_SYSTEM.Client from SMS_R_System`
+`where SMS_R_System.Name like "%0"`
+`or SMS_R_System.Name like "%2"`
+`or SMS_R_System.Name like "%4"`
+`or SMS_R_System.Name like "%6"`
+`or SMS_R_System.Name like "%8"`
+
