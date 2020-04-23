@@ -1,130 +1,133 @@
-SCCM: Logs and descriptions
-SCCM Client Log Files
-	• CAS – Content Access Service. Maintains the local package cache.
-	• Ccmexec.log – Records activities of the client and the SMS Agent Host service.
-	• CertificateMaintenance.log – Maintains certificates for Active Directory directory service and management points.
-	• ClientIDManagerStartup.log – Creates and maintains the client GUID.
-	• ClientLocation.log – Site assignment tasks.
-	• ContentTransferManager.log – Schedules the Background Intelligent Transfer Service (BITS) or the Server Message Block (SMB) to download or to access SMS packages.
-	• DataTransferService.log – Records all BITS communication for policy or package access.
-	• Execmgr.log – Records advertisements that run. (This)
-	• FileBITS.log – Records all SMB package access tasks.
-	• Fsinvprovider.log (renamed to FileSystemFile.log in all SMS 2003 Service Packs) – Windows Management Instrumentation (WMI) provider for software inventory and file collection.
-	• InventoryAgent.log – Creates discovery data records (DDRs) and hardware and software inventory records.
-	• LocationServices.log – Finds management points and distribution points.
-	• Mifprovider.log – The WMI provider for .MIF files.
-	• Mtrmgr.log – Monitors all software metering processes.
-	• PolicyAgent.log – Requests policies by using the Data Transfer service.
-	• PolicyAgentProvider.log – Records policy changes.
-	• PolicyEvaluator.log – Records new policy settings.
-	• Remctrl.log – Logs when the remote control component (WUSER32) starts.
-	• Scheduler.log – Records schedule tasks for all client operations.
-	• Smscliui.log – Records usage of the Systems Management tool in Control Panel.
-	• StatusAgent.log – Logs status messages that are created by the client components.
-	• SWMTRReportGen.log – Generates a usage data report that is collected by the metering agent. (This data is logged in Mtrmgr.log.)
+
+
+
+
+
+
+• CAS – Content Access Service. Maintains the local package cache.
+• Ccmexec.log – Records activities of the client and the SMS Agent Host service.
+• CertificateMaintenance.log – Maintains certificates for Active Directory directory service and management points.
+• ClientIDManagerStartup.log – Creates and maintains the client GUID.
+• ClientLocation.log – Site assignment tasks.
+• ContentTransferManager.log – Schedules the Background Intelligent Transfer Service (BITS) or the Server Message Block (SMB) to download or to access SMS packages.
+• DataTransferService.log – Records all BITS communication for policy or package access.
+• Execmgr.log – Records advertisements that run. (This)
+• FileBITS.log – Records all SMB package access tasks.
+• Fsinvprovider.log (renamed to FileSystemFile.log in all SMS 2003 Service Packs) – Windows Management Instrumentation (WMI) provider for software inventory and file collection.
+• InventoryAgent.log – Creates discovery data records (DDRs) and hardware and software inventory records.
+• LocationServices.log – Finds management points and distribution points.
+• Mifprovider.log – The WMI provider for .MIF files.
+• Mtrmgr.log – Monitors all software metering processes.
+• PolicyAgent.log – Requests policies by using the Data Transfer service.
+• PolicyAgentProvider.log – Records policy changes.
+• PolicyEvaluator.log – Records new policy settings.
+• Remctrl.log – Logs when the remote control component (WUSER32) starts.
+• Scheduler.log – Records schedule tasks for all client operations.
+• Smscliui.log – Records usage of the Systems Management tool in Control Panel.
+• StatusAgent.log – Logs status messages that are created by the client components.
+• SWMTRReportGen.log – Generates a usage data report that is collected by the metering agent. (This data is logged in Mtrmgr.log.)
  
 Server Log Files
-	• Ccm.log – Client Configuration Manager tasks.
-	• Cidm.log – Records changes to the client settings by the Client Install Data Manager (CIDM).
-	• Colleval.log – Logs when collections are created, changed and deleted by the Collection Evaluator.
-	• Compsumm.log – Records Component Status Summarizer tasks.
-	• Cscnfsvc.log – Records Courier Sender confirmation service tasks.
-	• Dataldr.log – Processes Management Information Format (MIF) files and hardware inventory in the Configuration Manager 2007 database.
-	• Ddm.log – Saves DDR information to the Configuration Manager 2007 database by the Discovery Data Manager.
-	• Despool.log – Records incoming site-to-site communication transfers.
-	• Distmgr.log – Records package creation, compression, delta replication, and information updates.
-	• Hman.log – Records site configuration changes, and publishes site information in Active Directory Domain Services.
-	• Inboxast.log – Records files that are moved from the management point to the corresponding SMS\INBOXES folder.
-	• Inboxmgr.log – Records file maintenance.
-	• Invproc.log – Records the processing of delta MIF files for the Dataloader component from client inventory files.
-	• Mpcontrol.log – Records the registration of the management point with WINS. Records the availability of the management point every 10 minutes.
-	• Mpfdm.log – Management point component that moves client files to the corresponding SMS\INBOXES folder.
-	• MPMSI.log – Management point .msi installation log.
-	• MPSetup.log – Records the management point installation wrapper process.
-	• Ntsvrdis.log – Configuration Manager 2007 server discovery.
-	• Offermgr.log – Records advertisement updates.
-	• Offersum.log – Records summarization of advertisement status messages.
-	• Policypv.log – Records updates to the client policies to reflect changes to client settings or advertisements.
-	• Replmgr.log – Records the replication of files between the site server components and the Scheduler component.
-	• Rsetup.log – Reporting point setup log.
-	• Sched.log – Records site-to-site job and package replication.
-	• Sender.log – Records files that are sent to other child and parent sites.
-	• Sinvproc.log – Records client software inventory data processing to the site database in Microsoft SQL Server.
-	• Sitecomp.log – Records maintenance of the installed site components.
-	• Sitectrl.log – Records site setting changes to the Sitectrl.ct0 file.
-	• Sitestat.log – Records the monitoring process of all site systems.
-	• Smsdbmon.log – Records database changes.
-	• Smsexec.log – Records processing of all site server component threads.
-	• Smsprov.log – Records WMI provider access to the site database.
-	• SMSReportingInstall.log – Records the Reporting Point installation. This component starts the installation tasks and processes configuration changes.
-	• SMSSHVSetup.log – Records the success or failure (with failure reason) of installing the System Health Validator point.
-	• Srvacct.log – Records the maintenance of accounts when the site uses standard security.
-	• Statmgr.log – Writes all status messages to the database.
-	• Swmproc.log – Processes metering files and maintains settings.
+• Ccm.log – Client Configuration Manager tasks.
+• Cidm.log – Records changes to the client settings by the Client Install Data Manager (CIDM).
+• Colleval.log – Logs when collections are created, changed and deleted by the Collection Evaluator.
+• Compsumm.log – Records Component Status Summarizer tasks.
+• Cscnfsvc.log – Records Courier Sender confirmation service tasks.
+• Dataldr.log – Processes Management Information Format (MIF) files and hardware inventory in the Configuration Manager 2007 database.
+• Ddm.log – Saves DDR information to the Configuration Manager 2007 database by the Discovery Data Manager.
+• Despool.log – Records incoming site-to-site communication transfers.
+• Distmgr.log – Records package creation, compression, delta replication, and information updates.
+• Hman.log – Records site configuration changes, and publishes site information in Active Directory Domain Services.
+• Inboxast.log – Records files that are moved from the management point to the corresponding SMS\INBOXES folder.
+• Inboxmgr.log – Records file maintenance.• Invproc.log – Records the processing of delta MIF files for the Dataloader component from client inventory files.
+• Mpcontrol.log – Records the registration of the management point with WINS. Records the availability of the management point every 10 minutes.
+• Mpfdm.log – Management point component that moves client files to the corresponding SMS\INBOXES folder.
+• MPMSI.log – Management point .msi installation log.
+• MPSetup.log – Records the management point installation wrapper process.
+• Ntsvrdis.log – Configuration Manager 2007 server discovery.
+• Offermgr.log – Records advertisement updates.
+• Offersum.log – Records summarization of advertisement status messages.
+• Policypv.log – Records updates to the client policies to reflect changes to client settings or advertisements.
+• Replmgr.log – Records the replication of files between the site server components and the Scheduler component.
+• Rsetup.log – Reporting point setup log.
+• Sched.log – Records site-to-site job and package replication.
+• Sender.log – Records files that are sent to other child and parent sites.
+• Sinvproc.log – Records client software inventory data processing to the site database in Microsoft SQL Server.
+• Sitecomp.log – Records maintenance of the installed site components.
+• Sitectrl.log – Records site setting changes to the Sitectrl.ct0 file.
+• Sitestat.log – Records the monitoring process of all site systems.
+• Smsdbmon.log – Records database changes.
+• Smsexec.log – Records processing of all site server component threads.
+• Smsprov.log – Records WMI provider access to the site database.
+• SMSReportingInstall.log – Records the Reporting Point installation. This component starts the installation tasks and processes configuration changes.
+• SMSSHVSetup.log – Records the success or failure (with failure reason) of installing the System Health Validator point.
+• Srvacct.log – Records the maintenance of accounts when the site uses standard security.
+• Statmgr.log – Writes all status messages to the database.
+• Swmproc.log – Processes metering files and maintains settings.
  
 Admin Console Log Files
-	• RepairWizard.log – Records errors, warnings, and information about the process of running the Repair Wizard.
-	• ResourceExplorer.log – Records errors, warnings, and information about running the Resource Explorer.
-	• SMSAdminUI.log – Records the local Configuration Manager 2007 console tasks when you connect to Configuration Manager 2007 sites.
+• RepairWizard.log – Records errors, warnings, and information about the process of running the Repair Wizard.
+• ResourceExplorer.log – Records errors, warnings, and information about running the Resource Explorer.
+• SMSAdminUI.log – Records the local Configuration Manager 2007 console tasks when you connect to Configuration Manager 2007 sites.
  
 Management Point Log Files
-	• MP_Ddr.log – Records the conversion of XML.ddr records from clients, and copies them to the site server.
-	• MP_GetAuth.log – Records the status of the site management points.
-	• MP_GetPolicy.log – Records policy information.
-	• MP_Hinv.log – Converts XML hardware inventory records from clients and copies the files to the site server.
-	• MP_Location.log – Records location manager tasks.
-	• MP_Policy.log – Records policy communication.
-	• MP_Relay.log – Copies files that are collected from the client.
-	• MP_Retry.log – Records the hardware inventory retry processes.
-	• MP_Sinv.log – Converts XML hardware inventory records from clients and copies them to the site server.
-	• MP_Status.log – Converts XML.svf status message files from clients and copies them to the site server.
+• MP_Ddr.log – Records the conversion of XML.ddr records from clients, and copies them to the site server.
+• MP_GetAuth.log – Records the status of the site management points.
+• MP_GetPolicy.log – Records policy information.
+• MP_Hinv.log – Converts XML hardware inventory records from clients and copies the files to the site server.
+• MP_Location.log – Records location manager tasks.
+• MP_Policy.log – Records policy communication.
+• MP_Relay.log – Copies files that are collected from the client.
+• MP_Retry.log – Records the hardware inventory retry processes.
+• MP_Sinv.log – Converts XML hardware inventory records from clients and copies them to the site server.
+• MP_Status.log – Converts XML.svf status message files from clients and copies them to the site server.
  
 Mobile Device Management Log Files
-	• DmClientHealth.log – Records the GUIDs of all the mobile device clients that are communicating with the Device Management Point.
-	• DmClientRegistration.log – Records registration requests from and responses to the mobile device client in Native mode.
-	• DmpDatastore.log – Records all the site database connections and queries made by the Device Management Point.
-	• DmpDiscovery.log – Records all the discovery data from the mobile device clients on the Device Management Point.
-	• DmpFileCollection.log – Records mobile device file collection data from mobile device clients on the Device Management Point.
-	• DmpHardware.log – Records hardware inventory data from mobile device clients on the Device Management Point.
-	• DmpIsapi.log – Records mobile device communication data from device clients on the Device Management Point.
-	• dmpMSI.log – Records the MSI data for Device Management Point setup.
-	• DMPSetup.log – Records the mobile device management setup process.
-	• DmpSoftware.log – Records mobile device software distribution data from mobile device clients on the Device Management Point.
-	• DmpStatus.log – Records mobile device status messages data from mobile device clients on the Device Management Point.
-	• FspIsapi.log – Records Fallback Status Point communication data from mobile device clients and client computers on the Fallback Status Point.
+• DmClientHealth.log – Records the GUIDs of all the mobile device clients that are communicating with the Device Management Point.
+• DmClientRegistration.log – Records registration requests from and responses to the mobile device client in Native mode.
+• DmpDatastore.log – Records all the site database connections and queries made by the Device Management Point.
+• DmpDiscovery.log – Records all the discovery data from the mobile device clients on the Device Management Point.
+• DmpFileCollection.log – Records mobile device file collection data from mobile device clients on the Device Management Point.
+• DmpHardware.log – Records hardware inventory data from mobile device clients on the Device Management Point.
+• DmpIsapi.log – Records mobile device communication data from device clients on the Device Management Point.
+• dmpMSI.log – Records the MSI data for Device Management Point setup.
+• DMPSetup.log – Records the mobile device management setup process.
+• DmpSoftware.log – Records mobile device software distribution data from mobile device clients on the Device Managment Point.
+• DmpStatus.log – Records mobile device status messages data from mobile device clients on the Device Management Point.
+• FspIsapi.log – Records Fallback Status Point communication data from mobile device clients and client computers on the Fallback Status Point.
  
 Mobile Device Client Log Files
-	• DmCertEnroll.log – Records certificate enrollment data on mobile device clients.
-	• DMCertResp.htm (in \temp) – Records HTML response from the certificate server when the mobile device Enroller program requests a client authentication certificate on mobile device clients.
-	• DmClientSetup.log – Records client setup data on mobile device clients.
-	• DmClientXfer.log – Records client transfer data for Windows Mobile Device Center and ActiveSync deployments.
-	• DmCommonInstaller.log – Records client transfer file installation for setting up mobile device client transfer files on client computers.
-	• DmInstaller.log – Records whether DMInstaller correctly calls DmClientSetup and whether DmClientSetup exits with success or failure on mobile device clients.
-	• DmInvExtension.log – Records Inventory Extension file installation for setting up Inventory Extension files on client computers.
-	• DmSvc.log – Records mobile device management service data on mobile device clients.
+• DmCertEnroll.log – Records certificate enrollment data on mobile device clients.
+• DMCertResp.htm (in \temp) – Records HTML response from the certificate server when the mobile device Enroller program requests a client authentication certificate on mobile device clients.
+• DmClientSetup.log – Records client setup data on mobile device clients.
+• DmClientXfer.log – Records client transfer data for Windows Mobile Device Center and ActiveSync deployments.
+• DmCommonInstaller.log – Records client transfer file installation for setting up mobile device client transfer files on client computers.
+• DmInstaller.log – Records whether DMInstaller correctly calls DmClientSetup and whether DmClientSetup exits with success or failure on mobile device clients.
+• DmInvExtension.log – Records Inventory Extension file installation for setting up Inventory Extension files on client computers.
+• DmSvc.log – Records mobile device management service data on mobile device clients.
  
 Operating System Deployment Log Files
-	• CCMSetup.log – Provides information about client-based operating system actions.
-	• CreateTSMedia.log – Provides information about task sequence media when it is created. This log is generated on the computer running the Configuration Manager 2007 administrator console.
-	• DriverCatalog.log – Provides information about device drivers that have been imported into the driver catalogue.
-	• MP_ClientIDManager.log – Provides information about the Configuration Manager 2007 management point when it responds to Configuration Manager 2007 client ID requests from boot media or PXE. This log is generated on the Configuration Manager 2007 management point.
-	• MP_DriverManager.log – Provides information about the Configuration Manager 2007 management point when it responds to a request from the Auto Apply Driver task sequence action. This log is generated on the Configuration Manager 2007 management point.
-	• MP_Location.log – Provides information about the Configuration Manager 2007 management point when it responds to request state store or release state store requests from the state migration point. This log is generated on the Configuration Manager 2007 management point.
-	• Pxecontrol.log – Provides information about the PXE Control Manager.
-	• PXEMsi.log – Provides information about the PXE service point and is generated when the PXE service point site server has been created.
-	• PXESetup.log – Provides information about the PXE service point and is generated when the PXE service point site server has been created.
-	• Setupact.log Setupapi.log Setuperr.log Provide information about Windows Sysprep and setup logs.
-	• SmpIsapi.log – Provides information about the state migration point Configuration Manager 2007 client request responses.
-	• Smpmgr.log – Provides information about the results of state migration point health checks and configuration changes.
-	• SmpMSI.log – Provides information about the state migration point and is generated when the state migration point site server has been created.
-	• Smsprov.log – Provides information about the SMS provider.
-	• Smspxe.log – Provides information about the Configuration Manager 2007 PXE service point.
-	• SMSSMPSetup.log – Provides information about the state migration point and is generated when the state migration point site server has been created.
+• CCMSetup.log – Provides information about client-based operating system actions.
+• CreateTSMedia.log – Provides information about task sequence media when it is created. This log is generated on the computer running the Configuration Manager 2007 administrator console.
+• DriverCatalog.log – Provides information about device drivers that have been imported into the driver catalogue.
+• MP_ClientIDManager.log – Provides information about the Configuration Manager 2007 management point when it responds to Configuration Manager 2007 client ID requests from boot media or PXE. This log is generated on the Configuration Manager 2007 management point.
+• MP_DriverManager.log – Provides information about the Configuration Manager 2007 management point when it responds to a request from the Auto Apply Driver task sequence action. This log is generated on the Configuration Manager 2007 management point.
+• MP_Location.log – Provides information about the Configuration Manager 2007 management point when it responds to request state store or release state store requests from the state migration point. This log is generated on the Configuration Manager 2007 management point.
+• Pxecontrol.log – Provides information about the PXE Control Manager.
+• PXEMsi.log – Provides information about the PXE service point and is generated when the PXE service point site server has been created.
+• PXESetup.log – Provides information about the PXE service point and is generated when the PXE service point site server has been created.
+• Setupact.log Setupapi.log Setuperr.log Provide information about Windows Sysprep and setup logs.
+• SmpIsapi.log – Provides information about the state migration point Configuration Manager 2007 client request responses.
+• Smpmgr.log – Provides information about the results of state migration point health checks and configuration changes.
+• SmpMSI.log – Provides information about the state migration point and is generated when the state migration point site server has been created.
+• Smsprov.log – Provides information about the SMS provider.
+• Smspxe.log – Provides information about the Configuration Manager 2007 PXE service point.
+• SMSSMPSetup.log – Provides information about the state migration point and is generated when the state migration point site server has been created.
 	• Smsts.log – General location for all operating system deployment and task sequence log events.
 	• TaskSequenceProvider.log – Provides information about task sequences when they are imported, exported, or edited.
 	• USMT Log loadstate.log – Provides information about the User State Migration Tool (USMT) regarding the restore of user state data.
-	• USMT Log scanstate.log – Provides information about the USMT regarding the capture of user state data.
- 
+• USMT Log scanstate.log – Provides information about the USMT regarding the capture of user state data.
+
 Network Access Protection Log Files
 	• Ccmcca.log – Logs the processing of compliance evaluation based on Configuration Manager NAP policy processing and contains the processing of remediation for each software update required for compliance.
 	• CIAgent.log – Tracks the process of remediation and compliance. However, the software updates log file, *Updateshandler.log – provides more informative details on installing the software updates required for compliance.
